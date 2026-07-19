@@ -13,6 +13,8 @@ inside the simulated environment.
 section below for exactly what has and hasn't been verified — I'd rather be
 precise about that than overstate it.
 
+<img width="953" height="724" alt="螢幕擷取畫面 2026-03-24 031822" src="https://github.com/user-attachments/assets/07934fff-98dc-466f-9256-7ede0ab14e9c" />
+
 ## Status
 
 ### ✅ Verified working
